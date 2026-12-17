@@ -36,9 +36,9 @@
 
 ### 📌 Featured Backend & Automation Projects
 
-* **Financial Intelligence & Automation System** — Cloud-hosted Python application integrated with the Telegram Bot API, automated OFX/CSV bank statement ETL routines, PostgreSQL (Supabase) persistence, and an interactive Streamlit dashboard.
-* **Document Extraction & Report Automation Toolkit** *(packaging in progress)* — Python pipeline for scanned PDF text/OCR extraction, checksum and REST API data validation, and automated `.docx`, `.xlsx`, and `.pdf` document generation.
-* **Google Sheets Batch ETL & Sync Engine** *(packaging in progress)* — Python automation toolkit for high-volume spreadsheet synchronization, row-level integrity auditing, and rule-based record classification.
+* **[`financial-intelligence-bot`](https://github.com/louigibclr/financial-intelligence-bot)** — Cloud-hosted Python application integrated with the Telegram Bot API, automated OFX/CSV bank statement ETL routines, PostgreSQL (Supabase) persistence, and an interactive Streamlit dashboard.
+* **[`docflow-automation-toolkit`](https://github.com/louigibclr/docflow-automation-toolkit)** — Modular Python pipeline for PDF triage, Mod-11 validation, ViaCEP address normalization, balance reconciliation, and automated `.docx`, `.xlsx`, `.json`, and `.csv` report generation.
+* **[`sheets-crm-sync-engine`](https://github.com/louigibclr/sheets-crm-sync-engine)** — High-throughput Python ETL & CRM sync engine featuring ISO 7064 Mod 97-10 pre-batch auditing, terminal status shielding, a pure-stdlib HTTPS Keep-Alive threadpool with atomic checkpoints, and Excel CRM output.
 
 ### 🛡️ Cybersecurity Bootcamp Study Labs (Santander + DIO)
 

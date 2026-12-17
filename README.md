@@ -42,8 +42,8 @@
 
 ### 🛡️ Cybersecurity Bootcamp Study Labs (Santander + DIO)
 
-* **[`guardai-dio-agent`](https://github.com/louigibclr/guardai-dio-agent)** — AI agent workspace and Python AppSec study lab focused on SQL Injection mitigation (`parameterized queries`), automated verification tests, and MITRE ATT&CK study notes.
-* **[`Analise-e-Estudo-Defensivo-sobre-Ransomware-e-Keylogger-com-Python-`](https://github.com/louigibclr/Analise-e-Estudo-Defensivo-sobre-Ransomware-e-Keylogger-com-Python-)** — Pure-Python standard-library study lab implementing SHA-256 File Integrity Monitoring (FIM), Shannon entropy spike detection, 3-2-1 backup checksum validation, and JSONL/Sigma log parsing.
+* **[`guardai-appsec-study-agent`](https://github.com/louigibclr/guardai-appsec-study-agent)** — AI agent workspace and Python AppSec study lab focused on SQL Injection mitigation (`parameterized queries`), automated verification tests, and MITRE ATT&CK study notes.
+* **[`python-file-integrity-monitor-lab`](https://github.com/louigibclr/python-file-integrity-monitor-lab)** — Pure-Python standard-library study lab implementing SHA-256 File Integrity Monitoring (FIM), Shannon entropy spike detection, 3-2-1 backup checksum validation, and JSONL/Sigma log parsing.
 
 ---
 
